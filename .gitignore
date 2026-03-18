@@ -1,0 +1,5 @@
+venv/
+*.csv
+*.json
+cpg.bin
+chunks.txt
